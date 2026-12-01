@@ -3,12 +3,12 @@ from ollama import chat
 messages = [
     {
         'role': 'user',
-        'content': 'What is 17 × 23?'
+        'content': 'Quanto é 9 x 9?'
     }
 ]
 
 response = chat(
-    model = "dolphin-mistral:7b",
+    model = "delta1.0:9b",
     think = False,
     messages=messages,
 )
