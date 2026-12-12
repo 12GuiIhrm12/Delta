@@ -1,16 +1,7 @@
-from ollama import chat
+import ollama
+from brain import Delta
 
-messages = [
-    {
-        'role': 'user',
-        'content': 'Quanto é 9 x 9?'
-    }
-]
-
-response = chat(
-    model = "delta1.0:9b",
-    think = False,
-    messages=messages,
-)
-
-print("Delta:", response.message.content)
+delta = Delta()
+while True:
+    _input_ = input("Você: "); 
+    print("Delta:", delta.answer(_input_))
